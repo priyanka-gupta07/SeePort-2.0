@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+.DS_Store
+Thumbs.db
+
+03_Application/SeePort V2/.env
